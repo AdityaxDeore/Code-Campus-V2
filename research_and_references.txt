@@ -1,0 +1,29 @@
+# 1. Foundational Computer Science Education & Collaborative Learning
+
+Peer Instruction: Ten years of experience and results
+Benefits of collaborative learning
+A systematic review of approaches for teaching introductory programming and their influence on success
+
+# 2. Computer-Supported Collaborative Learning (CSCL) in Tech Ed
+
+What do you mean by collaborative learning?
+Ten years of computer-supported collaborative learning: A meta-analysis of CSCL in STEM education during 2005–2014
+Computer-supported collaborative learning: An historical perspective
+
+# 3. Peer Instruction & Active Learning in Computing
+
+Success in introductory programming: What works?
+Experience report: peer instruction in introductory computing
+Peer instruction contributes to self-efficacy in CS1
+
+# 4. EdTech Platforms, Gamification & Student Engagement
+
+From game design elements to gamefulness: defining gamification
+Exploring the impact of gamification on student engagement and learning outcomes in online programming courses
+Active learning increases student performance in science, engineering, and mathematics
+
+# 5. Core Academic Hubs for Ongoing CS Education Research
+
+ACM SIGCSE (Special Interest Group on Computer Science Education)
+IEEE Transactions on Education
+Raspberry Pi Computing Education Research Centre
